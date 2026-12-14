@@ -27,6 +27,18 @@ function createMedia(item) {
         return video;
     }
 
+    if (type === "videoLoop") {
+        const video = document.createElement("video");
+        video.classList.add("mainImgClass");
+        video.id = "imgModalu";
+        video.src = item.href;
+        video.controls = true;
+        video.autoplay = true;
+        video.loop = true;
+
+        return video;
+    }
+
     const img = document.createElement("img");
     img.classList.add("mainImgClass");
     img.id = "imgModalu";
